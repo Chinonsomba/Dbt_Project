@@ -1,0 +1,231 @@
+[0m11:39:01.185385 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020CC451C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020CC539BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020CC539BC50>]}
+
+
+============================== 11:39:01.200336 | 7f8945c3-0ed9-4a90-9cf1-0c9d5f755036 ==============================
+[0m11:39:01.200336 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:39:01.203304 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:40:10.825384 [debug] [MainThread]: Starter project path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m11:40:10.884587 [info ] [MainThread]: 
+Your new dbt project "ecommerce" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:40:10.887165 [info ] [MainThread]: Setting up your profile.
+[0m11:40:22.824192 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:40:22.825358 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:40:22.826298 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:42:35.319877 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AE72CC6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AE8147ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AE8147C50>]}
+
+
+============================== 11:42:35.330485 | d7e97111-b7a0-457b-8c75-9ff38ee431e7 ==============================
+[0m11:42:35.330485 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:42:35.332404 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:45:35.455017 [debug] [MainThread]: Starter project path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m11:45:35.481628 [info ] [MainThread]: 
+Your new dbt project "ecommerce_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:45:35.486045 [info ] [MainThread]: Setting up your profile.
+[0m11:45:40.958349 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:45:40.959341 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:45:40.960159 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:50:31.352681 [info ] [MainThread]: Profile ecommerce_project written to C:\Users\chinonso.mba\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:50:31.355820 [debug] [MainThread]: Command `dbt init` succeeded at 11:50:31.355505 after 476.14 seconds
+[0m11:50:31.356872 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AF243DE00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AE91BE7B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AF23E1BF0>]}
+[0m11:50:31.357875 [debug] [MainThread]: Flushing usage events
+[0m11:50:33.376236 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:50:48.928267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C7A2CC6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C7B14BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C7B14BC50>]}
+
+
+============================== 11:50:48.939969 | 175b1337-5f1f-4a45-8361-d65f2ba41efc ==============================
+[0m11:50:48.939969 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:50:48.942090 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:50:49.030528 [info ] [MainThread]: dbt version: 1.11.6
+[0m11:50:49.032337 [info ] [MainThread]: python version: 3.13.2
+[0m11:50:49.033898 [info ] [MainThread]: python path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\python.exe
+[0m11:50:49.040901 [info ] [MainThread]: os info: Windows-11-10.0.22000-SP0
+[0m11:50:51.276410 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:50:51.278052 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:50:51.279542 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:50:51.434826 [info ] [MainThread]: Using profiles dir at C:\Users\chinonso.mba\.dbt
+[0m11:50:51.436306 [info ] [MainThread]: Using profiles.yml file at C:\Users\chinonso.mba\.dbt\profiles.yml
+[0m11:50:51.438040 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\chinonso.mba\Dbt_Project\Algora_analytics\dbt_project.yml
+[0m11:50:51.440252 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m11:50:51.444235 [debug] [MainThread]: Command `dbt debug` failed at 11:50:51.443734 after 2.76 seconds
+[0m11:50:51.445415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C054BFCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C05530A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C0545DE10>]}
+[0m11:50:51.446890 [debug] [MainThread]: Flushing usage events
+[0m11:50:53.152917 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:56:26.509092 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217E388C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217E470BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217E470BC50>]}
+
+
+============================== 11:56:26.519748 | 17609ce2-d60f-49de-af70-f1c5faa2b9c1 ==============================
+[0m11:56:26.519748 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:56:26.521731 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:56:26.585076 [info ] [MainThread]: dbt version: 1.11.6
+[0m11:56:26.586419 [info ] [MainThread]: python version: 3.13.2
+[0m11:56:26.587812 [info ] [MainThread]: python path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\python.exe
+[0m11:56:26.589182 [info ] [MainThread]: os info: Windows-11-10.0.22000-SP0
+[0m11:56:28.437472 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:56:28.438494 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:56:28.439308 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:56:28.609326 [info ] [MainThread]: Using profiles dir at C:\Users\chinonso.mba\.dbt
+[0m11:56:28.610888 [info ] [MainThread]: Using profiles.yml file at C:\Users\chinonso.mba\.dbt\profiles.yml
+[0m11:56:28.612386 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\chinonso.mba\Dbt_Project\Algora_analytics\dbt_project.yml
+[0m11:56:28.613850 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m11:56:28.617179 [debug] [MainThread]: Command `dbt debug` failed at 11:56:28.616837 after 2.40 seconds
+[0m11:56:28.618109 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217EEA0FCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217EEA80A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217EE9ADE10>]}
+[0m11:56:28.619027 [debug] [MainThread]: Flushing usage events
+[0m11:56:30.497915 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:59:28.024271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259D9DEC6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259DAC6BED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259DAC6BC50>]}
+
+
+============================== 11:59:28.034944 | 511a7e0f-fb62-4195-a86c-4240f0777627 ==============================
+[0m11:59:28.034944 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:59:28.036979 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:59:28.096244 [info ] [MainThread]: dbt version: 1.11.6
+[0m11:59:28.099264 [info ] [MainThread]: python version: 3.13.2
+[0m11:59:28.100687 [info ] [MainThread]: python path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\python.exe
+[0m11:59:28.102185 [info ] [MainThread]: os info: Windows-11-10.0.22000-SP0
+[0m11:59:30.105265 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:59:30.105926 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:59:30.106464 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:59:30.231339 [info ] [MainThread]: Using profiles dir at C:\Users\chinonso.mba\.dbt
+[0m11:59:30.232627 [info ] [MainThread]: Using profiles.yml file at C:\Users\chinonso.mba\.dbt\profiles.yml
+[0m11:59:30.233794 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\chinonso.mba\Dbt_Project\Algora_analytics\dbt_project.yml
+[0m11:59:30.234966 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m11:59:30.237224 [debug] [MainThread]: Command `dbt debug` failed at 11:59:30.236919 after 2.51 seconds
+[0m11:59:30.238010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259E4F5FCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259E4FD0A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259E4EFDE10>]}
+[0m11:59:30.238814 [debug] [MainThread]: Flushing usage events
+[0m11:59:32.040633 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:00:40.792971 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DAD74C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DAE5CBED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DAE5CBC50>]}
+
+
+============================== 12:00:40.803522 | 6123089c-75fe-42a8-8959-a3795ef86668 ==============================
+[0m12:00:40.803522 [info ] [MainThread]: Running with dbt=1.11.6
+[0m12:00:40.805901 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:00:40.865845 [info ] [MainThread]: dbt version: 1.11.6
+[0m12:00:40.867386 [info ] [MainThread]: python version: 3.13.2
+[0m12:00:40.868979 [info ] [MainThread]: python path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\python.exe
+[0m12:00:40.870398 [info ] [MainThread]: os info: Windows-11-10.0.22000-SP0
+[0m12:00:42.576196 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:00:42.577191 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:00:42.578008 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:00:42.760900 [info ] [MainThread]: Using profiles dir at C:\Users\chinonso.mba\.dbt
+[0m12:00:42.762381 [info ] [MainThread]: Using profiles.yml file at C:\Users\chinonso.mba\.dbt\profiles.yml
+[0m12:00:42.763910 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\chinonso.mba\Dbt_Project\Algora_analytics\dbt_project.yml
+[0m12:00:42.765478 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m12:00:42.769535 [debug] [MainThread]: Command `dbt debug` failed at 12:00:42.768993 after 2.20 seconds
+[0m12:00:42.771272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DB88EFCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DB8960A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020DB888DE10>]}
+[0m12:00:42.773229 [debug] [MainThread]: Flushing usage events
+[0m12:00:44.512438 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:02:37.643139 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001910073C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191015B7ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000191015B7C50>]}
+
+
+============================== 12:02:37.653859 | 6f9639c2-2c8d-4d50-9beb-4dd99233d9e2 ==============================
+[0m12:02:37.653859 [info ] [MainThread]: Running with dbt=1.11.6
+[0m12:02:37.655916 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\chinonso.mba\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:02:37.721848 [info ] [MainThread]: dbt version: 1.11.6
+[0m12:02:37.723182 [info ] [MainThread]: python version: 3.13.2
+[0m12:02:37.724567 [info ] [MainThread]: python path: C:\Users\chinonso.mba\AppData\Local\Programs\Python\Python313\python.exe
+[0m12:02:37.725922 [info ] [MainThread]: os info: Windows-11-10.0.22000-SP0
+[0m12:02:39.552634 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:02:39.553834 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:02:39.555044 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:02:39.658669 [info ] [MainThread]: Using profiles dir at C:\Users\chinonso.mba\.dbt
+[0m12:02:39.659654 [info ] [MainThread]: Using profiles.yml file at C:\Users\chinonso.mba\.dbt\profiles.yml
+[0m12:02:39.660417 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\chinonso.mba\Dbt_Project\Algora_analytics\dbt_project.yml
+[0m12:02:39.662480 [info ] [MainThread]: adapter type: snowflake
+[0m12:02:39.663267 [info ] [MainThread]: adapter version: 1.11.2
+[0m12:02:39.664042 [info ] [MainThread]: Configuration:
+[0m12:02:39.664687 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:02:39.666006 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:02:39.667090 [info ] [MainThread]: Required dependencies:
+[0m12:02:39.667941 [debug] [MainThread]: Executing "git --help"
+[0m12:02:39.729449 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m12:02:39.730400 [debug] [MainThread]: STDERR: "b''"
+[0m12:02:39.730921 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m12:02:39.731864 [info ] [MainThread]: Connection:
+[0m12:02:39.732584 [info ] [MainThread]:   account: "NO40832.af-south-1.aws"
+[0m12:02:39.733578 [info ] [MainThread]:   user: CHINONSO
+[0m12:02:39.734244 [info ] [MainThread]:   database: ecommerce_analytics
+[0m12:02:39.735028 [info ] [MainThread]:   warehouse: Algora_Analytics_WH
+[0m12:02:39.736054 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m12:02:39.737204 [info ] [MainThread]:   schema: dev_chinonso
+[0m12:02:39.739914 [info ] [MainThread]:   authenticator: None
+[0m12:02:39.741077 [info ] [MainThread]:   oauth_client_id: None
+[0m12:02:39.741859 [info ] [MainThread]:   query_tag: None
+[0m12:02:39.742780 [info ] [MainThread]:   client_session_keep_alive: False
+[0m12:02:39.743628 [info ] [MainThread]:   host: None
+[0m12:02:39.744554 [info ] [MainThread]:   port: None
+[0m12:02:39.746847 [info ] [MainThread]:   proxy_host: None
+[0m12:02:39.747581 [info ] [MainThread]:   proxy_port: None
+[0m12:02:39.748396 [info ] [MainThread]:   protocol: None
+[0m12:02:39.749141 [info ] [MainThread]:   connect_retries: 1
+[0m12:02:39.749981 [info ] [MainThread]:   connect_timeout: None
+[0m12:02:39.750733 [info ] [MainThread]:   retry_on_database_errors: False
+[0m12:02:39.751984 [info ] [MainThread]:   retry_all: False
+[0m12:02:39.753137 [info ] [MainThread]:   insecure_mode: False
+[0m12:02:39.754410 [info ] [MainThread]:   reuse_connections: True
+[0m12:02:39.756128 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m12:02:39.757502 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m12:02:39.759484 [info ] [MainThread]: Registered adapter: snowflake=1.11.2
+[0m12:02:40.858279 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m12:02:40.961130 [debug] [MainThread]: Using snowflake connection "debug"
+[0m12:02:40.961731 [debug] [MainThread]: On debug: select 1 as id
+[0m12:02:40.962225 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:02:42.141266 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m12:02:42.143288 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m12:02:42.145733 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m12:02:42.149280 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:02:42.152329 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\chinonso.mba\Dbt_Project\Algora_analytics\dbt_project.yml> not found
+
+[0m12:02:42.157630 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001: Could not connect to Snowflake backend after 2 attempt(s).Aborting
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m12:02:42.175393 [debug] [MainThread]: Command `dbt debug` failed at 12:02:42.167872 after 4.83 seconds
+[0m12:02:42.180813 [debug] [MainThread]: Connection 'debug' was left open.
+[0m12:02:42.182601 [debug] [MainThread]: On debug: No close available on handle
+[0m12:02:42.184051 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001910BC8AB10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001910B943BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001910B86B240>]}
+[0m12:02:42.185075 [debug] [MainThread]: Flushing usage events
+[0m12:02:45.958002 [debug] [MainThread]: An error was encountered while trying to flush usage events
